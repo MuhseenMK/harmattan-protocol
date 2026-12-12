@@ -47,8 +47,7 @@ Progress saves in the browser (localStorage). A save code in the Report tab move
 
 ## Author
 
-Muhammad Muhsin Khamis (DarkSage), Cybersecurity, Bayero University Kano.
-Training content informed by the TechBiz Academy SOC Analyst and Ethical Hacking internship tracks.
+Muhammad Muhsin Khamis (DarkSage), Cybersecurity Student, Bayero University Kano.
 
 ## Licence
 
