@@ -43,7 +43,7 @@ Progress saves in the browser (localStorage). A save code in the Report tab move
 ## Notes
 
 - Built with vanilla HTML, CSS and JavaScript. Fonts load from Google Fonts and fall back to system monospace offline.
-- Tested with an automatic player that completes every case and drill through the real interface in headless Chrome. Not yet tested on physical phones.
+- Tested with an automatic player that completes every case and drill through the real interface in headless Chrome. 
 
 ## Author
 
